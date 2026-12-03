@@ -42,7 +42,7 @@ const portfolioData = {
     {
       period: "11/2026 — Present",
       role: "Software Engineering Intern",
-      company: "iDev",
+      company: "VNFT Group",
       companyUrl: "#",
       location: "Ho Chi Minh City, Viet Nam",
       description: "Engineered backend modules and CRUD API services for employee and attendance management using Spring MVC, Spring Data JPA, and PostgreSQL. Integrated front-end administration views with asynchronous REST endpoints and authored comprehensive OpenAPI/Swagger documentation.",
