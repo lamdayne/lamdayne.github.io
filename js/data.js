@@ -32,12 +32,21 @@ const portfolioData = {
   experiences: [
     {
       period: "04/2026 — 07/2026",
-      role: "Software Engineering Intern",
+      role: "Backend Developer Intern",
       company: "iDev",
       companyUrl: "#",
       location: "Ho Chi Minh City, Viet Nam",
       description: "Engineered backend modules and CRUD API services for employee and attendance management using Spring MVC, Spring Data JPA, and PostgreSQL. Integrated front-end administration views with asynchronous REST endpoints and authored comprehensive OpenAPI/Swagger documentation.",
       tags: ["Spring Boot", "PostgreSQL", "JPA / Hibernate", "JavaScript", "Git"]
+    },
+    {
+      period: "11/2026 — Present",
+      role: "Software Engineering Intern",
+      company: "iDev",
+      companyUrl: "#",
+      location: "Ho Chi Minh City, Viet Nam",
+      description: "Engineered backend modules and CRUD API services for employee and attendance management using Spring MVC, Spring Data JPA, and PostgreSQL. Integrated front-end administration views with asynchronous REST endpoints and authored comprehensive OpenAPI/Swagger documentation.",
+      tags: ["Spring Boot", "PostgreSQL", "JPA / Hibernate", "JavaScript", "Git", "Kafka", "ELK", "React", "Redis", "Typescript"]
     }
   ],
 
